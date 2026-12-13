@@ -210,8 +210,9 @@ export const Hero: React.FC = () => {
                         stroke="url(#heroCurveGrad)"
                         strokeWidth="3.5"
                         strokeLinecap="round"
-                        initial={{ pathLength: 0 }}
-                        animate={{ pathLength: 1 }}
+                        strokeDasharray="400"
+                        initial={{ strokeDashoffset: 400 }}
+                        animate={{ strokeDashoffset: 0 }}
                         transition={{ duration: 1.2, ease: 'easeOut' }}
                       />
 
