@@ -144,10 +144,11 @@ export const Hero: React.FC = () => {
                     </div>
                   </div>
 
-                  <div className="relative h-40 w-full">
+                  <div className="relative h-44 w-full overflow-hidden">
                     <svg
-                      viewBox="0 0 420 150"
-                      className="h-full w-full overflow-visible"
+                      viewBox="0 0 420 148"
+                      preserveAspectRatio="xMidYMid meet"
+                      className="h-full w-full block overflow-hidden"
                       role="img"
                       aria-label="Abstract upward business growth trajectory illustration"
                     >
@@ -159,65 +160,68 @@ export const Hero: React.FC = () => {
                           <stop offset="100%" stopColor="#C026D3" />
                         </linearGradient>
                         <linearGradient id="heroAreaGradLight" x1="0" y1="0" x2="0" y2="1">
-                          <stop offset="0%" stopColor="#2563EB" stopOpacity="0.16" />
+                          <stop offset="0%" stopColor="#2563EB" stopOpacity="0.14" />
                           <stop offset="100%" stopColor="#FFFFFF" stopOpacity="0" />
                         </linearGradient>
                       </defs>
 
-                      {[30, 65, 100, 132].map((y) => (
+                      {[28, 64, 100, 136].map((y) => (
                         <line
                           key={y}
-                          x1="0"
+                          x1="8"
                           y1={y}
-                          x2="420"
+                          x2="412"
                           y2={y}
                           stroke="rgba(15,23,42,0.08)"
                           strokeDasharray="4 4"
                         />
                       ))}
 
-                      {[
-                        { x: 34, h: 28, fill: '#00B4E6', op: 0.35 },
-                        { x: 84, h: 42, fill: '#00B4E6', op: 0.45 },
-                        { x: 134, h: 52, fill: '#2563EB', op: 0.5 },
-                        { x: 184, h: 66, fill: '#2563EB', op: 0.58 },
-                        { x: 234, h: 78, fill: '#7C3AED', op: 0.65 },
-                        { x: 284, h: 94, fill: '#7C3AED', op: 0.72 },
-                        { x: 334, h: 110, fill: '#C026D3', op: 0.8 },
-                      ].map((bar, idx) => (
-                        <motion.rect
-                          key={bar.x}
-                          x={bar.x}
-                          y={132 - bar.h}
-                          width="22"
-                          rx="5"
-                          fill={bar.fill}
-                          fillOpacity={bar.op}
-                          initial={{ height: 0, y: 132 }}
-                          animate={{ height: bar.h, y: 132 - bar.h }}
-                          transition={{ duration: 0.6, delay: 0.25 + idx * 0.07 }}
-                        />
-                      ))}
-
                       <path
-                        d="M 16 122 C 95 118, 150 94, 215 74 C 280 54, 332 42, 396 18 L 396 132 L 16 132 Z"
+                        d="M 16 110 C 95 102, 155 82, 215 64 C 275 46, 330 32, 396 16 L 396 136 L 16 136 Z"
                         fill="url(#heroAreaGradLight)"
                       />
 
+                      {[
+                        { x: 34, h: 18, fill: '#00B4E6', op: 0.45 },
+                        { x: 84, h: 28, fill: '#00B4E6', op: 0.55 },
+                        { x: 134, h: 38, fill: '#2563EB', op: 0.62 },
+                        { x: 184, h: 52, fill: '#2563EB', op: 0.68 },
+                        { x: 234, h: 66, fill: '#7C3AED', op: 0.74 },
+                        { x: 284, h: 80, fill: '#7C3AED', op: 0.8 },
+                        { x: 334, h: 94, fill: '#C026D3', op: 0.86 },
+                      ].map((bar, idx) => (
+                        <g key={bar.x} transform={`translate(${bar.x}, 136)`}>
+                          <motion.rect
+                            x={0}
+                            y={-bar.h}
+                            width="22"
+                            height={bar.h}
+                            rx="5"
+                            fill={bar.fill}
+                            fillOpacity={bar.op}
+                            style={{ transformOrigin: '0px 0px' }}
+                            initial={{ scaleY: 0, opacity: 0 }}
+                            animate={{ scaleY: 1, opacity: 1 }}
+                            transition={{ duration: 0.55, delay: 0.2 + idx * 0.07, ease: 'easeOut' }}
+                          />
+                        </g>
+                      ))}
+
                       <motion.path
-                        d="M 16 122 C 95 118, 150 94, 215 74 C 280 54, 332 42, 396 18"
+                        d="M 16 110 C 95 102, 155 82, 215 64 C 275 46, 330 32, 396 16"
                         fill="none"
                         stroke="url(#heroCurveGradLight)"
                         strokeWidth="3.5"
                         strokeLinecap="round"
-                        strokeDasharray="400"
-                        initial={{ strokeDashoffset: 400 }}
+                        strokeDasharray="398"
+                        initial={{ strokeDashoffset: 398 }}
                         animate={{ strokeDashoffset: 0 }}
-                        transition={{ duration: 1.2, ease: 'easeOut' }}
+                        transition={{ duration: 1.15, ease: 'easeOut' }}
                       />
 
                       <motion.path
-                        d="M 382 14 L 401 16 L 392 33"
+                        d="M 382 12 L 400 15 L 391 31"
                         fill="none"
                         stroke="#C026D3"
                         strokeWidth="3.5"
@@ -225,7 +229,7 @@ export const Hero: React.FC = () => {
                         strokeLinejoin="round"
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
-                        transition={{ delay: 1.0 }}
+                        transition={{ delay: 0.95 }}
                       />
                     </svg>
                   </div>
