@@ -68,20 +68,6 @@ export const IndustryCards: React.FC<IndustryCardsProps> = ({ onSelectCategory }
                 </p>
               </div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 rounded-2xl border border-slate-200/80 bg-slate-50/80 p-3.5 text-xs leading-relaxed">
-                <div>
-                  <p className="font-semibold uppercase tracking-wider text-slate-500 mb-1">
-                    Core Challenge
-                  </p>
-                  <p className="text-slate-700">{segment.challengeSummary}</p>
-                </div>
-                <div className="sm:border-l sm:border-slate-200 sm:pl-3">
-                  <p className="font-semibold uppercase tracking-wider text-brand-blue mb-1">
-                    How Growsca Solves It
-                  </p>
-                  <p className="text-slate-700">{segment.approachSummary}</p>
-                </div>
-              </div>
 
               <div className="space-y-2.5">
                 <div className="flex items-center justify-between">
