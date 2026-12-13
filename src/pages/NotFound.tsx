@@ -4,13 +4,13 @@ import { ArrowLeft, Home } from 'lucide-react';
 
 export const NotFound: React.FC = () => {
   return (
-    <main className="flex min-h-[82vh] items-center justify-center px-4 pt-24 pb-16">
+    <main className="flex min-h-[82vh] items-center justify-center px-4 pt-24 pb-16 bg-white">
       <div className="max-w-lg text-center space-y-6">
         <p className="font-display text-7xl sm:text-8xl font-extrabold text-gradient">404</p>
-        <h1 className="font-display text-2xl sm:text-3xl font-bold text-white">
+        <h1 className="font-display text-2xl sm:text-3xl font-bold text-slate-950">
           This Page Couldn&apos;t Be Found
         </h1>
-        <p className="text-sm sm:text-base text-zinc-400 leading-relaxed">
+        <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
           The page you are looking for may have been moved or does not exist. Let&apos;s get you
           back to building your growth strategy.
         </p>
@@ -25,7 +25,7 @@ export const NotFound: React.FC = () => {
           <button
             type="button"
             onClick={() => window.history.back()}
-            className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-semibold text-zinc-200 hover:bg-white/10 transition-colors"
+            className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-700 hover:bg-slate-50 transition-colors"
           >
             <ArrowLeft className="h-4 w-4" />
             Go Back

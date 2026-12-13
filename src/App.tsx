@@ -4,7 +4,6 @@ import { MotionConfig } from 'framer-motion';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
 import { WhatsAppButton } from './components/WhatsAppButton';
-import { CustomCursor } from './components/CustomCursor';
 import { HomePage } from './pages/HomePage';
 import { PrivacyPolicy } from './pages/PrivacyPolicy';
 import { TermsConditions } from './pages/TermsConditions';
@@ -14,8 +13,7 @@ export const App: React.FC = () => {
   return (
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
-        <div className="min-h-screen bg-obsidian text-white flex flex-col">
-          <CustomCursor />
+        <div className="min-h-screen bg-white text-slate-900 flex flex-col">
           <Navbar />
           <div className="flex-1">
             <Routes>

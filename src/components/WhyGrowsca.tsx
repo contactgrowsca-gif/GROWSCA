@@ -25,7 +25,7 @@ const ICON_MAP: Record<Differentiator['iconName'], React.FC<{ className?: string
 
 export const WhyGrowsca: React.FC = () => {
   return (
-    <section className="relative py-20 sm:py-28">
+    <section className="relative py-20 sm:py-28 bg-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <motion.div
@@ -36,56 +36,56 @@ export const WhyGrowsca: React.FC = () => {
             className="lg:col-span-5 lg:sticky lg:top-28 space-y-7"
           >
             <div className="space-y-4">
-              <span className="inline-block rounded-full border border-brand-purple/35 bg-brand-purple/10 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-brand-purple">
+              <span className="inline-block rounded-full border border-fuchsia-200 bg-fuchsia-50 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-fuchsia-700">
                 Why Growsca?
               </span>
-              <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-white leading-tight">
+              <h2 className="font-display text-3xl sm:text-4xl font-extrabold text-slate-950 leading-tight">
                 Not Just Another Agency.{' '}
                 <span className="text-gradient">Your Growth Partner.</span>
               </h2>
-              <p className="text-base text-zinc-400 leading-relaxed">
+              <p className="text-base text-slate-600 leading-relaxed">
                 Businesses rarely fail from a lack of effort—they stall when strategy, brand
                 credibility, and execution are disconnected. Growsca unifies all three.
               </p>
             </div>
 
-            <div className="rounded-3xl p-[1px] bg-gradient-to-br from-brand-cyan/40 via-brand-violet/30 to-brand-purple/40 shadow-card">
-              <div className="rounded-3xl bg-charcoal/95 p-6 space-y-5">
-                <h3 className="font-display text-xl font-bold text-white leading-snug">
+            <div className="rounded-3xl p-[1.5px] bg-gradient-to-br from-brand-cyan/45 via-brand-violet/35 to-brand-purple/45 shadow-card">
+              <div className="rounded-3xl bg-white p-6 space-y-5">
+                <h3 className="font-display text-xl font-bold text-slate-950 leading-snug">
                   We Don&apos;t Believe in One-Size-Fits-All Growth.
                 </h3>
 
                 <div className="space-y-3">
-                  <div className="rounded-2xl border border-white/[0.06] bg-white/[0.02] p-4 space-y-2">
-                    <p className="text-xs font-semibold uppercase tracking-wider text-zinc-400">
+                  <div className="rounded-2xl border border-slate-200 bg-slate-50 p-4 space-y-2">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-slate-500">
                       Generic Agency Templates
                     </p>
-                    <ul className="space-y-1.5 text-xs text-zinc-400">
+                    <ul className="space-y-1.5 text-xs text-slate-500">
                       {[
                         'Identical packages pushed to every industry',
                         'Random posts without a conversion system',
                         'Disconnected website, maps & ad channels',
                       ].map((item) => (
                         <li key={item} className="flex items-center gap-2">
-                          <X className="h-3.5 w-3.5 text-zinc-500 shrink-0" />
+                          <X className="h-3.5 w-3.5 text-slate-400 shrink-0" />
                           {item}
                         </li>
                       ))}
                     </ul>
                   </div>
 
-                  <div className="rounded-2xl border border-brand-cyan/30 bg-brand-gradient-soft p-4 space-y-2">
-                    <p className="text-xs font-semibold uppercase tracking-wider text-brand-cyan">
+                  <div className="rounded-2xl border border-blue-200 bg-brand-gradient-soft p-4 space-y-2">
+                    <p className="text-xs font-semibold uppercase tracking-wider text-brand-blue">
                       The GROWSCA Partner Model
                     </p>
-                    <ul className="space-y-1.5 text-xs text-zinc-100">
+                    <ul className="space-y-1.5 text-xs font-medium text-slate-800">
                       {[
                         'Industry-specific playbooks for all 4 segments',
                         'Strategy, branding, web & lead systems aligned',
                         'Direct enquiry pathways built for real growth',
                       ].map((item) => (
                         <li key={item} className="flex items-center gap-2">
-                          <Check className="h-3.5 w-3.5 text-brand-cyan shrink-0" />
+                          <Check className="h-3.5 w-3.5 text-brand-blue shrink-0" />
                           {item}
                         </li>
                       ))}
@@ -110,11 +110,11 @@ export const WhyGrowsca: React.FC = () => {
                     idx === DIFFERENTIATORS.length - 1 ? 'sm:col-span-2' : ''
                   }`}
                 >
-                  <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white/[0.05] border border-white/10 text-brand-cyan">
+                  <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-brand-gradient-soft border border-blue-100 text-brand-blue">
                     <Icon className="h-5 w-5" />
                   </div>
-                  <h3 className="font-display text-lg font-bold text-white">{item.title}</h3>
-                  <p className="text-sm leading-relaxed text-zinc-400">{item.description}</p>
+                  <h3 className="font-display text-lg font-bold text-slate-950">{item.title}</h3>
+                  <p className="text-sm leading-relaxed text-slate-600">{item.description}</p>
                 </motion.div>
               );
             })}

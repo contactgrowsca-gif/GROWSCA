@@ -32,38 +32,38 @@ export const GrowscaLogo: React.FC<GrowscaLogoProps> = ({
         aria-hidden="true"
       >
         <defs>
-          <linearGradient id="growscaLogoGrad" x1="8" y1="54" x2="58" y2="8" gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor="#00D4FF" />
-            <stop offset="40%" stopColor="#3B82F6" />
-            <stop offset="72%" stopColor="#8B5CF6" />
-            <stop offset="100%" stopColor="#D946EF" />
+          <linearGradient id="growscaLogoGradLight" x1="8" y1="54" x2="58" y2="8" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#00B4E6" />
+            <stop offset="40%" stopColor="#2563EB" />
+            <stop offset="72%" stopColor="#7C3AED" />
+            <stop offset="100%" stopColor="#C026D3" />
           </linearGradient>
         </defs>
         <path
           d="M46.5 18.2A22 22 0 1 0 13.8 46.8"
-          stroke="#FFFFFF"
+          stroke="#0F172A"
           strokeWidth="6.5"
           strokeLinecap="round"
         />
         <path
           d="M52 29.5A22 22 0 0 1 42.5 50.8"
-          stroke="#FFFFFF"
+          stroke="#0F172A"
           strokeWidth="6.5"
           strokeLinecap="round"
         />
-        <rect x="17" y="42" width="5.5" height="10" rx="1.5" fill="#00D4FF" />
-        <rect x="26" y="36" width="5.5" height="16" rx="1.5" fill="#3B82F6" />
-        <rect x="35" y="29" width="5.5" height="23" rx="1.5" fill="#8B5CF6" />
+        <rect x="17" y="42" width="5.5" height="10" rx="1.5" fill="#00B4E6" />
+        <rect x="26" y="36" width="5.5" height="16" rx="1.5" fill="#2563EB" />
+        <rect x="35" y="29" width="5.5" height="23" rx="1.5" fill="#7C3AED" />
         <path
           d="M17 34C27 32.5 39 25.5 49.5 14"
-          stroke="url(#growscaLogoGrad)"
+          stroke="url(#growscaLogoGradLight)"
           strokeWidth="4.2"
           strokeLinecap="round"
         />
-        <path d="M44 10.5L55 9L52.5 20L44 10.5Z" fill="url(#growscaLogoGrad)" />
+        <path d="M44 10.5L55 9L52.5 20L44 10.5Z" fill="url(#growscaLogoGradLight)" />
       </svg>
       <span className="font-display text-2xl sm:text-[1.65rem] font-extrabold tracking-tight leading-none">
-        <span className="text-white">Grow</span>
+        <span className="text-slate-900">Grow</span>
         <span className="text-gradient">Sca</span>
       </span>
     </span>

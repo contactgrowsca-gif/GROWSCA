@@ -31,7 +31,7 @@ export const Services: React.FC = () => {
   };
 
   return (
-    <section id="services" className="relative py-20 sm:py-28">
+    <section id="services" className="relative py-20 sm:py-28 bg-white">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
@@ -40,13 +40,13 @@ export const Services: React.FC = () => {
           transition={{ duration: 0.5 }}
           className="max-w-3xl mx-auto text-center space-y-4 mb-14 sm:mb-16"
         >
-          <span className="inline-block rounded-full border border-brand-violet/30 bg-brand-violet/10 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-brand-violet">
+          <span className="inline-block rounded-full border border-violet-200 bg-violet-50 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-violet-700">
             Our Services
           </span>
-          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white">
+          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950">
             Everything Your Business Needs to <span className="text-gradient">Grow.</span>
           </h2>
-          <p className="text-base sm:text-lg text-zinc-400">
+          <p className="text-base sm:text-lg text-slate-600">
             End-to-end strategic, creative, and digital capabilities engineered to work together as
             one unified growth engine.
           </p>
@@ -62,38 +62,38 @@ export const Services: React.FC = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.45, delay: idx * 0.05 }}
-                className={`gradient-border-card group relative flex flex-col justify-between rounded-3xl p-6 sm:p-7 transition-all duration-300 hover:-translate-y-1 ${service.spanClass}`}
+                className={`gradient-border-card group relative flex flex-col justify-between rounded-3xl p-6 sm:p-7 shadow-card transition-all duration-300 hover:-translate-y-1 hover:shadow-card-hover ${service.spanClass}`}
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
-                    <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-gradient-soft border border-white/10 text-brand-cyan transition-transform duration-300 group-hover:scale-110">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-brand-gradient-soft border border-blue-100 text-brand-blue transition-transform duration-300 group-hover:scale-110">
                       <Icon className="h-6 w-6" />
                     </div>
                     <button
                       type="button"
                       onClick={scrollToAssessment}
                       aria-label={`Enquire about ${service.title}`}
-                      className="rounded-full border border-white/10 p-2 text-zinc-400 opacity-70 transition-all duration-300 group-hover:border-brand-cyan/40 group-hover:text-white group-hover:opacity-100"
+                      className="rounded-full border border-slate-200 p-2 text-slate-400 transition-all duration-300 group-hover:border-brand-blue/40 group-hover:bg-blue-50 group-hover:text-brand-blue"
                     >
                       <ArrowUpRight className="h-4 w-4" />
                     </button>
                   </div>
 
                   <div className="space-y-2">
-                    <h3 className="font-display text-xl font-bold text-white group-hover:text-gradient transition-colors">
+                    <h3 className="font-display text-xl font-bold text-slate-950 group-hover:text-gradient transition-colors">
                       {service.title}
                     </h3>
-                    <p className="text-sm leading-relaxed text-zinc-400 group-hover:text-zinc-300 transition-colors">
+                    <p className="text-sm leading-relaxed text-slate-600">
                       {service.description}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex flex-wrap gap-2 pt-5 mt-5 border-t border-white/[0.06]">
+                <div className="flex flex-wrap gap-2 pt-5 mt-5 border-t border-slate-100">
                   {service.deliverables.map((tag) => (
                     <span
                       key={tag}
-                      className="rounded-full bg-white/[0.04] border border-white/[0.08] px-3 py-1 text-[11px] font-medium text-zinc-300"
+                      className="rounded-full bg-slate-50 border border-slate-200 px-3 py-1 text-[11px] font-medium text-slate-600"
                     >
                       {tag}
                     </span>

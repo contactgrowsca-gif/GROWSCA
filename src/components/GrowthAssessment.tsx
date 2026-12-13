@@ -106,8 +106,8 @@ export const GrowthAssessment: React.FC = () => {
   };
 
   return (
-    <section id="assessment" className="relative py-20 sm:py-28">
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-radial-glow opacity-60" />
+    <section id="assessment" className="relative py-20 sm:py-28 bg-slate-50/75 border-y border-slate-100">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-radial-glow" />
 
       <div className="relative mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
         <motion.div
@@ -117,30 +117,32 @@ export const GrowthAssessment: React.FC = () => {
           transition={{ duration: 0.5 }}
           className="text-center space-y-4 mb-10 sm:mb-12"
         >
-          <span className="inline-block rounded-full border border-brand-cyan/30 bg-brand-cyan/10 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-brand-cyan">
+          <span className="inline-block rounded-full border border-sky-200 bg-sky-50 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-sky-700">
             Interactive Growth Assessment
           </span>
-          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white">
+          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950">
             What&apos;s Holding Your <span className="text-gradient">Business Back?</span>
           </h2>
-          <p className="max-w-2xl mx-auto text-sm sm:text-base text-zinc-400">
+          <p className="max-w-2xl mx-auto text-sm sm:text-base text-slate-600">
             Answer 3 quick questions about your business. We&apos;ll pre-fill your tailored brief
             directly into WhatsApp so our strategy team can guide you on the right next steps.
           </p>
         </motion.div>
 
-        <div className="rounded-3xl p-[1px] bg-gradient-to-br from-brand-cyan/45 via-brand-blue/30 to-brand-purple/45 shadow-card">
-          <div className="rounded-3xl bg-charcoal/95 backdrop-blur-2xl p-6 sm:p-10">
+        <div className="rounded-3xl p-[1.5px] bg-gradient-to-br from-brand-cyan/45 via-brand-blue/30 to-brand-purple/45 shadow-card-hover">
+          <div className="rounded-3xl bg-white p-6 sm:p-10">
             {!submittedUrl ? (
               <>
                 <div className="mb-8 space-y-3">
                   <div className="flex items-center justify-between text-xs sm:text-sm font-medium">
-                    <span className="text-zinc-300">
-                      Step <strong className="text-white">{step}</strong> of {totalSteps}
+                    <span className="text-slate-600">
+                      Step <strong className="text-slate-950">{step}</strong> of {totalSteps}
                     </span>
-                    <span className="text-brand-cyan">{Math.round(progressPercent)}% Complete</span>
+                    <span className="font-semibold text-brand-blue">
+                      {Math.round(progressPercent)}% Complete
+                    </span>
                   </div>
-                  <div className="h-2 w-full overflow-hidden rounded-full bg-white/10">
+                  <div className="h-2 w-full overflow-hidden rounded-full bg-slate-100">
                     <motion.div
                       className="h-full rounded-full bg-brand-gradient"
                       initial={false}
@@ -160,7 +162,7 @@ export const GrowthAssessment: React.FC = () => {
                       transition={{ duration: 0.25 }}
                       className="space-y-6"
                     >
-                      <h3 className="font-display text-xl sm:text-2xl font-bold text-white">
+                      <h3 className="font-display text-xl sm:text-2xl font-bold text-slate-950">
                         What type of business do you run?
                       </h3>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -176,12 +178,12 @@ export const GrowthAssessment: React.FC = () => {
                               }}
                               className={`flex items-center justify-between rounded-2xl border px-5 py-4 text-left text-sm sm:text-base font-medium transition-all duration-200 ${
                                 selected
-                                  ? 'border-brand-cyan bg-brand-cyan/15 text-white shadow-glow-sm'
-                                  : 'border-white/10 bg-white/[0.03] text-zinc-200 hover:border-white/25 hover:bg-white/[0.06]'
+                                  ? 'border-brand-blue bg-blue-50 text-slate-950 shadow-sm'
+                                  : 'border-slate-200 bg-slate-50/70 text-slate-700 hover:border-brand-blue/40 hover:bg-white'
                               }`}
                             >
                               <span>{option}</span>
-                              {selected && <Check className="h-4 w-4 text-brand-cyan shrink-0" />}
+                              {selected && <Check className="h-4 w-4 text-brand-blue shrink-0" />}
                             </button>
                           );
                         })}
@@ -198,7 +200,7 @@ export const GrowthAssessment: React.FC = () => {
                       transition={{ duration: 0.25 }}
                       className="space-y-6"
                     >
-                      <h3 className="font-display text-xl sm:text-2xl font-bold text-white">
+                      <h3 className="font-display text-xl sm:text-2xl font-bold text-slate-950">
                         What is your biggest challenge?
                       </h3>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -214,12 +216,12 @@ export const GrowthAssessment: React.FC = () => {
                               }}
                               className={`flex items-center justify-between rounded-2xl border px-5 py-4 text-left text-sm sm:text-base font-medium transition-all duration-200 ${
                                 selected
-                                  ? 'border-brand-violet bg-brand-violet/15 text-white shadow-glow-sm'
-                                  : 'border-white/10 bg-white/[0.03] text-zinc-200 hover:border-white/25 hover:bg-white/[0.06]'
+                                  ? 'border-brand-violet bg-violet-50 text-slate-950 shadow-sm'
+                                  : 'border-slate-200 bg-slate-50/70 text-slate-700 hover:border-brand-violet/40 hover:bg-white'
                               }`}
                             >
                               <span>{option}</span>
-                              {selected && <Check className="h-4 w-4 text-brand-cyan shrink-0" />}
+                              {selected && <Check className="h-4 w-4 text-brand-violet shrink-0" />}
                             </button>
                           );
                         })}
@@ -236,7 +238,7 @@ export const GrowthAssessment: React.FC = () => {
                       transition={{ duration: 0.25 }}
                       className="space-y-6"
                     >
-                      <h3 className="font-display text-xl sm:text-2xl font-bold text-white">
+                      <h3 className="font-display text-xl sm:text-2xl font-bold text-slate-950">
                         What are you looking to achieve?
                       </h3>
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
@@ -252,12 +254,12 @@ export const GrowthAssessment: React.FC = () => {
                               }}
                               className={`flex items-center justify-between rounded-2xl border px-5 py-4 text-left text-sm sm:text-base font-medium transition-all duration-200 ${
                                 selected
-                                  ? 'border-brand-purple bg-brand-purple/15 text-white shadow-glow-sm'
-                                  : 'border-white/10 bg-white/[0.03] text-zinc-200 hover:border-white/25 hover:bg-white/[0.06]'
+                                  ? 'border-brand-purple bg-fuchsia-50 text-slate-950 shadow-sm'
+                                  : 'border-slate-200 bg-slate-50/70 text-slate-700 hover:border-brand-purple/40 hover:bg-white'
                               }`}
                             >
                               <span>{option}</span>
-                              {selected && <Check className="h-4 w-4 text-brand-cyan shrink-0" />}
+                              {selected && <Check className="h-4 w-4 text-brand-purple shrink-0" />}
                             </button>
                           );
                         })}
@@ -277,20 +279,20 @@ export const GrowthAssessment: React.FC = () => {
                       className="space-y-6"
                     >
                       <div className="space-y-2">
-                        <h3 className="font-display text-xl sm:text-2xl font-bold text-white">
+                        <h3 className="font-display text-xl sm:text-2xl font-bold text-slate-950">
                           Where should our strategy team reach you?
                         </h3>
-                        <p className="text-xs sm:text-sm text-zinc-400">
-                          Selected: <span className="text-zinc-200">{businessType}</span> &bull;{' '}
-                          <span className="text-zinc-200">{challenge}</span> &bull;{' '}
-                          <span className="text-zinc-200">{goal}</span>
+                        <p className="text-xs sm:text-sm text-slate-500">
+                          Selected: <span className="font-medium text-slate-800">{businessType}</span> &bull;{' '}
+                          <span className="font-medium text-slate-800">{challenge}</span> &bull;{' '}
+                          <span className="font-medium text-slate-800">{goal}</span>
                         </p>
                       </div>
 
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
-                          <label htmlFor="assess-name" className="block text-xs font-medium text-zinc-300 mb-1.5">
-                            Your Name <span className="text-brand-cyan">*</span>
+                          <label htmlFor="assess-name" className="block text-xs font-semibold text-slate-700 mb-1.5">
+                            Your Name <span className="text-brand-blue">*</span>
                           </label>
                           <input
                             id="assess-name"
@@ -302,14 +304,14 @@ export const GrowthAssessment: React.FC = () => {
                               setErrors((prev) => ({ ...prev, name: undefined }));
                             }}
                             placeholder="Enter your full name"
-                            className="w-full rounded-xl border border-white/15 bg-obsidian/80 px-4 py-3 text-sm text-white placeholder-zinc-500 focus:border-brand-cyan focus:outline-none focus:ring-1 focus:ring-brand-cyan"
+                            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:border-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue/20"
                           />
-                          {errors.name && <p className="mt-1 text-xs text-rose-400">{errors.name}</p>}
+                          {errors.name && <p className="mt-1 text-xs text-rose-600">{errors.name}</p>}
                         </div>
 
                         <div>
-                          <label htmlFor="assess-phone" className="block text-xs font-medium text-zinc-300 mb-1.5">
-                            Phone / WhatsApp Number <span className="text-brand-cyan">*</span>
+                          <label htmlFor="assess-phone" className="block text-xs font-semibold text-slate-700 mb-1.5">
+                            Phone / WhatsApp Number <span className="text-brand-blue">*</span>
                           </label>
                           <input
                             id="assess-phone"
@@ -321,14 +323,14 @@ export const GrowthAssessment: React.FC = () => {
                               setErrors((prev) => ({ ...prev, phone: undefined }));
                             }}
                             placeholder="+91 98765 43210"
-                            className="w-full rounded-xl border border-white/15 bg-obsidian/80 px-4 py-3 text-sm text-white placeholder-zinc-500 focus:border-brand-cyan focus:outline-none focus:ring-1 focus:ring-brand-cyan"
+                            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:border-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue/20"
                           />
-                          {errors.phone && <p className="mt-1 text-xs text-rose-400">{errors.phone}</p>}
+                          {errors.phone && <p className="mt-1 text-xs text-rose-600">{errors.phone}</p>}
                         </div>
 
                         <div>
-                          <label htmlFor="assess-business" className="block text-xs font-medium text-zinc-300 mb-1.5">
-                            Business / Organization Name <span className="text-brand-cyan">*</span>
+                          <label htmlFor="assess-business" className="block text-xs font-semibold text-slate-700 mb-1.5">
+                            Business / Organization Name <span className="text-brand-blue">*</span>
                           </label>
                           <input
                             id="assess-business"
@@ -340,16 +342,16 @@ export const GrowthAssessment: React.FC = () => {
                               setErrors((prev) => ({ ...prev, businessName: undefined }));
                             }}
                             placeholder="Clinic, PG, Shop, or Public Office name"
-                            className="w-full rounded-xl border border-white/15 bg-obsidian/80 px-4 py-3 text-sm text-white placeholder-zinc-500 focus:border-brand-cyan focus:outline-none focus:ring-1 focus:ring-brand-cyan"
+                            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:border-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue/20"
                           />
                           {errors.businessName && (
-                            <p className="mt-1 text-xs text-rose-400">{errors.businessName}</p>
+                            <p className="mt-1 text-xs text-rose-600">{errors.businessName}</p>
                           )}
                         </div>
 
                         <div>
-                          <label htmlFor="assess-email" className="block text-xs font-medium text-zinc-300 mb-1.5">
-                            Email Address <span className="text-zinc-500">(Optional)</span>
+                          <label htmlFor="assess-email" className="block text-xs font-semibold text-slate-700 mb-1.5">
+                            Email Address <span className="text-slate-400">(Optional)</span>
                           </label>
                           <input
                             id="assess-email"
@@ -360,9 +362,9 @@ export const GrowthAssessment: React.FC = () => {
                               setErrors((prev) => ({ ...prev, email: undefined }));
                             }}
                             placeholder="you@business.com"
-                            className="w-full rounded-xl border border-white/15 bg-obsidian/80 px-4 py-3 text-sm text-white placeholder-zinc-500 focus:border-brand-cyan focus:outline-none focus:ring-1 focus:ring-brand-cyan"
+                            className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:border-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue/20"
                           />
-                          {errors.email && <p className="mt-1 text-xs text-rose-400">{errors.email}</p>}
+                          {errors.email && <p className="mt-1 text-xs text-rose-600">{errors.email}</p>}
                         </div>
                       </div>
 
@@ -370,7 +372,7 @@ export const GrowthAssessment: React.FC = () => {
                         <button
                           type="button"
                           onClick={() => setStep(3)}
-                          className="inline-flex items-center gap-2 text-sm font-medium text-zinc-400 hover:text-white transition-colors"
+                          className="inline-flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-slate-900 transition-colors"
                         >
                           <ArrowLeft className="h-4 w-4" />
                           Back
@@ -385,7 +387,7 @@ export const GrowthAssessment: React.FC = () => {
                         </button>
                       </div>
 
-                      <p className="text-[11px] text-zinc-500 text-center sm:text-right">
+                      <p className="text-[11px] text-slate-500 text-center sm:text-right">
                         Clicking submit opens WhatsApp with your selected answers pre-filled for a
                         personal consultation with the Growsca team.
                       </p>
@@ -394,12 +396,12 @@ export const GrowthAssessment: React.FC = () => {
                 </AnimatePresence>
 
                 {step < 4 && (
-                  <div className="mt-8 flex items-center justify-between pt-5 border-t border-white/[0.08]">
+                  <div className="mt-8 flex items-center justify-between pt-5 border-t border-slate-100">
                     <button
                       type="button"
                       onClick={() => setStep((s) => Math.max(1, s - 1))}
                       disabled={step === 1}
-                      className="inline-flex items-center gap-2 text-sm font-medium text-zinc-400 hover:text-white disabled:opacity-30 disabled:cursor-not-allowed transition-colors"
+                      className="inline-flex items-center gap-2 text-sm font-medium text-slate-500 hover:text-slate-900 disabled:opacity-35 disabled:cursor-not-allowed transition-colors"
                     >
                       <ArrowLeft className="h-4 w-4" />
                       Previous
@@ -409,7 +411,7 @@ export const GrowthAssessment: React.FC = () => {
                       type="button"
                       disabled={!canProceed}
                       onClick={() => setStep((s) => Math.min(4, s + 1))}
-                      className="inline-flex items-center gap-2 rounded-full bg-white/10 px-6 py-2.5 text-sm font-semibold text-white transition-all hover:bg-brand-gradient disabled:opacity-35 disabled:hover:bg-white/10 disabled:cursor-not-allowed"
+                      className="inline-flex items-center gap-2 rounded-full bg-slate-900 px-6 py-2.5 text-sm font-semibold text-white transition-all hover:bg-brand-gradient disabled:opacity-35 disabled:hover:bg-slate-900 disabled:cursor-not-allowed"
                     >
                       Continue
                       <ArrowRight className="h-4 w-4" />
@@ -419,14 +421,14 @@ export const GrowthAssessment: React.FC = () => {
               </>
             ) : (
               <div className="text-center space-y-6 py-4">
-                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-brand-gradient-soft border border-brand-cyan/40 text-brand-cyan">
+                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-brand-gradient-soft border border-blue-200 text-brand-blue">
                   <CheckCircle2 className="h-8 w-8" />
                 </div>
                 <div className="space-y-2">
-                  <h3 className="font-display text-2xl font-bold text-white">
+                  <h3 className="font-display text-2xl font-bold text-slate-950">
                     Your Growth Brief Is Ready on WhatsApp
                   </h3>
-                  <p className="max-w-lg mx-auto text-sm text-zinc-300">
+                  <p className="max-w-lg mx-auto text-sm text-slate-600">
                     If WhatsApp did not open automatically in a new tab, use the button below to
                     send your responses directly to our team.
                   </p>
@@ -446,7 +448,7 @@ export const GrowthAssessment: React.FC = () => {
                   <button
                     type="button"
                     onClick={handleCopySummary}
-                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
+                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-6 py-3.5 text-sm font-semibold text-slate-800 hover:bg-slate-50 transition-colors"
                   >
                     <Copy className="h-4 w-4" />
                     {copied ? 'Copied Brief' : 'Copy Summary'}
@@ -455,7 +457,7 @@ export const GrowthAssessment: React.FC = () => {
                   <button
                     type="button"
                     onClick={handleReset}
-                    className="inline-flex items-center gap-1.5 px-4 py-3 text-xs font-medium text-zinc-400 hover:text-white transition-colors"
+                    className="inline-flex items-center gap-1.5 px-4 py-3 text-xs font-medium text-slate-500 hover:text-slate-900 transition-colors"
                   >
                     <RotateCcw className="h-3.5 w-3.5" />
                     Start Over

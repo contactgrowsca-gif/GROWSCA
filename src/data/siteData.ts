@@ -15,8 +15,7 @@ export interface IndustrySegment {
   approachSummary: string;
   services: string[];
   ctaLabel: string;
-  accentFrom: string;
-  accentTo: string;
+  badgeClass: string;
 }
 
 export interface ServiceItem {
@@ -102,8 +101,7 @@ export const INDUSTRY_SEGMENTS: IndustrySegment[] = [
       'Digital Outreach & Campaign Communication',
     ],
     ctaLabel: 'Grow Your Public Presence',
-    accentFrom: '#00D4FF',
-    accentTo: '#3B82F6',
+    badgeClass: 'bg-sky-50 text-sky-700 border-sky-200',
   },
   {
     id: 'doctors',
@@ -127,8 +125,7 @@ export const INDUSTRY_SEGMENTS: IndustrySegment[] = [
       'Patient Enquiry Systems',
     ],
     ctaLabel: 'Grow Your Practice',
-    accentFrom: '#3B82F6',
-    accentTo: '#8B5CF6',
+    badgeClass: 'bg-blue-50 text-blue-700 border-blue-200',
   },
   {
     id: 'pg-hostels',
@@ -152,8 +149,7 @@ export const INDUSTRY_SEGMENTS: IndustrySegment[] = [
       'Branding & Property Creatives',
     ],
     ctaLabel: 'Fill Your Vacancies',
-    accentFrom: '#00D4FF',
-    accentTo: '#8B5CF6',
+    badgeClass: 'bg-violet-50 text-violet-700 border-violet-200',
   },
   {
     id: 'retail-local',
@@ -177,8 +173,7 @@ export const INDUSTRY_SEGMENTS: IndustrySegment[] = [
       'Customer Acquisition Strategy',
     ],
     ctaLabel: 'Grow Your Business',
-    accentFrom: '#8B5CF6',
-    accentTo: '#D946EF',
+    badgeClass: 'bg-fuchsia-50 text-fuchsia-700 border-fuchsia-200',
   },
 ];
 

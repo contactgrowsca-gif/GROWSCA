@@ -6,7 +6,7 @@ export const Process: React.FC = () => {
   const [activeStep, setActiveStep] = useState(0);
 
   return (
-    <section id="approach" className="relative py-20 sm:py-28 overflow-hidden">
+    <section id="approach" className="relative py-20 sm:py-28 overflow-hidden bg-slate-50/70 border-y border-slate-100">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 18 }}
@@ -15,13 +15,13 @@ export const Process: React.FC = () => {
           transition={{ duration: 0.5 }}
           className="max-w-3xl mx-auto text-center space-y-4 mb-16"
         >
-          <span className="inline-block rounded-full border border-brand-blue/30 bg-brand-blue/10 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-brand-blue">
+          <span className="inline-block rounded-full border border-blue-200 bg-blue-50 px-4 py-1 text-xs font-semibold uppercase tracking-widest text-blue-700">
             How We Work
           </span>
-          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white">
+          <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-950">
             Growth Is Not Guesswork. <span className="text-gradient">It&apos;s a Strategy.</span>
           </h2>
-          <p className="text-base sm:text-lg text-zinc-400">
+          <p className="text-base sm:text-lg text-slate-600">
             A structured four-phase framework that aligns every brand asset, website element, and
             marketing effort with measurable business momentum.
           </p>
@@ -30,7 +30,7 @@ export const Process: React.FC = () => {
         <div className="relative">
           <div
             aria-hidden="true"
-            className="hidden lg:block absolute top-10 left-[8%] right-[8%] h-[2px] bg-white/10 overflow-hidden rounded-full"
+            className="hidden lg:block absolute top-10 left-[8%] right-[8%] h-[2px] bg-slate-200 overflow-hidden rounded-full"
           >
             <motion.div
               initial={{ scaleX: 0 }}
@@ -60,7 +60,7 @@ export const Process: React.FC = () => {
                       className={`relative z-10 flex h-20 w-20 items-center justify-center rounded-2xl border font-display text-2xl font-extrabold transition-all duration-300 ${
                         isActive
                           ? 'border-transparent bg-brand-gradient text-white shadow-glow scale-105'
-                          : 'border-white/15 bg-charcoal text-zinc-200 hover:border-brand-cyan/50'
+                          : 'border-slate-200 bg-white text-slate-800 shadow-sm hover:border-brand-blue/50'
                       }`}
                     >
                       {step.number}
@@ -70,20 +70,20 @@ export const Process: React.FC = () => {
                   <div
                     className={`rounded-3xl border p-6 transition-all duration-300 h-[calc(100%-6.5rem)] flex flex-col justify-between ${
                       isActive
-                        ? 'border-brand-violet/50 bg-surface/90 shadow-glow-sm'
-                        : 'border-white/[0.08] bg-charcoal/70 hover:border-white/20'
+                        ? 'border-brand-violet/40 bg-white shadow-card-hover'
+                        : 'border-slate-200 bg-white/85 hover:border-slate-300 shadow-card'
                     }`}
                   >
                     <div className="space-y-3">
-                      <p className="text-xs font-semibold uppercase tracking-widest text-brand-cyan">
+                      <p className="text-xs font-semibold uppercase tracking-widest text-brand-blue">
                         STEP {step.number}
                       </p>
-                      <h3 className="font-display text-xl font-bold text-white">{step.title}</h3>
-                      <p className="text-sm leading-relaxed text-zinc-300">{step.description}</p>
+                      <h3 className="font-display text-xl font-bold text-slate-950">{step.title}</h3>
+                      <p className="text-sm leading-relaxed text-slate-600">{step.description}</p>
                     </div>
-                    <div className="mt-5 pt-4 border-t border-white/[0.07]">
-                      <span className="text-xs font-medium text-zinc-400">
-                        Focus: <strong className="text-zinc-200">{step.deliverable}</strong>
+                    <div className="mt-5 pt-4 border-t border-slate-100">
+                      <span className="text-xs font-medium text-slate-500">
+                        Focus: <strong className="text-slate-800">{step.deliverable}</strong>
                       </span>
                     </div>
                   </div>
