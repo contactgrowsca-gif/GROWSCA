@@ -102,7 +102,7 @@
 .industry-marquee-track {
   display: flex;
   width: max-content;
-  animation: industryMarquee 36s linear infinite;
+  animation: industryMarquee 45s linear infinite;
   will-change: transform;
 }
 

@@ -275,7 +275,7 @@ export const Contact: React.FC<ContactProps> = ({ preselectedCategory }) => {
                     required
                     value={businessName}
                     onChange={(e) => setBusinessName(e.target.value)}
-                    placeholder="Your business, clinic, PG, or office"
+                    placeholder="Your business, clinic, PG, real estate, or office"
                     className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:border-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue/20"
                   />
                 </div>

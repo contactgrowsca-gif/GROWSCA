@@ -80,7 +80,7 @@ export const WhyGrowsca: React.FC = () => {
                     </p>
                     <ul className="space-y-1.5 text-xs font-medium text-slate-800">
                       {[
-                        'Industry-specific playbooks for all 4 segments',
+                        'Industry-specific playbooks for all 5 segments',
                         'Strategy, branding, web & lead systems aligned',
                         'Direct enquiry pathways built for real growth',
                       ].map((item) => (

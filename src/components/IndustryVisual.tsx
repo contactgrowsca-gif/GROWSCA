@@ -97,5 +97,38 @@ export const IndustryVisual: React.FC<IndustryVisualProps> = ({ segmentId }) => 
           <rect x="174" y="94" width="132" height="10" rx="5" fill="#E2E8F0" />
         </svg>
       );
+
+    case 'real-estate':
+      return (
+        <svg viewBox="0 0 360 150" className="h-full w-full" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="reGradLight" x1="0" y1="0" x2="360" y2="150" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stopColor="#EEF2FF" />
+              <stop offset="100%" stopColor="#E0F2FE" />
+            </linearGradient>
+          </defs>
+          <rect width="360" height="150" rx="16" fill="url(#reGradLight)" />
+          {/* Modern Residential & Commercial Towers */}
+          <rect x="40" y="54" width="44" height="66" rx="8" fill="#FFFFFF" stroke="#4F46E5" strokeWidth="1.5" />
+          <rect x="76" y="34" width="54" height="86" rx="8" fill="#FFFFFF" stroke="#2563EB" strokeWidth="1.5" />
+          {[48, 66, 84, 102].map((y) => (
+            <g key={y}>
+              <rect x="88" y={y} width="12" height="10" rx="2.5" fill="#4F46E5" fillOpacity="0.45" />
+              <rect x="106" y={y} width="12" height="10" rx="2.5" fill="#00B4E6" fillOpacity="0.55" />
+            </g>
+          ))}
+          {[68, 86, 102].map((y) => (
+            <rect key={y} x="50" y={y} width="16" height="9" rx="2.5" fill="#C7D2FE" />
+          ))}
+          {/* Project Showcase & Site-Visit Card */}
+          <rect x="154" y="32" width="166" height="86" rx="14" fill="#FFFFFF" stroke="#A5B4FC" />
+          <path d="M174 62L190 48L206 62V78H174V62Z" fill="#EEF2FF" stroke="#4F46E5" strokeWidth="1.6" strokeLinejoin="round" />
+          <rect x="186" y="66" width="8" height="12" rx="1.5" fill="#4F46E5" fillOpacity="0.4" />
+          <rect x="218" y="50" width="84" height="9" rx="4.5" fill="#6366F1" fillOpacity="0.4" />
+          <rect x="218" y="66" width="62" height="8" rx="4" fill="#CBD5E1" />
+          <rect x="172" y="92" width="76" height="14" rx="7" fill="#E0E7FF" stroke="#6366F1" />
+          <rect x="256" y="92" width="48" height="14" rx="7" fill="#E0F2FE" />
+        </svg>
+      );
   }
 };

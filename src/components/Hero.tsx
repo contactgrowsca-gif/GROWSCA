@@ -297,7 +297,7 @@ export const Hero: React.FC = () => {
         >
           <p className="font-display text-sm sm:text-lg font-bold tracking-wide text-slate-900">
             One Growth Partner.{' '}
-            <span className="text-gradient">Four Business Segments.</span> Endless Possibilities.
+            <span className="text-gradient">Five Business Segments.</span> Endless Possibilities.
           </p>
         </motion.div>
       </div>

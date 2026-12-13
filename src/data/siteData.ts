@@ -3,6 +3,7 @@ export type BusinessSegmentId =
   | 'doctors'
   | 'pg-hostels'
   | 'retail-local'
+  | 'real-estate'
   | 'other';
 
 export interface IndustrySegment {
@@ -175,6 +176,30 @@ export const INDUSTRY_SEGMENTS: IndustrySegment[] = [
     ctaLabel: 'Grow Your Business',
     badgeClass: 'bg-fuchsia-50 text-fuchsia-700 border-fuchsia-200',
   },
+  {
+    id: 'real-estate',
+    categoryLabel: 'Real Estate / Property Developer',
+    shortTitle: 'Real Estate & Developers',
+    headline: 'Showcase Projects. Accelerate Sales.',
+    description:
+      'Help homebuyers and investors discover your properties, explore project details and connect directly with your sales team through high-trust digital campaigns.',
+    challengeSummary:
+      'Relying only on brokers or listing portals lowers margins and makes it harder to build trust around new residential or commercial projects.',
+    approachSummary:
+      'We build high-converting project websites, targeted lead generation campaigns, and direct WhatsApp site-visit funnels for qualified buyer enquiries.',
+    services: [
+      'Real Estate & Project Websites',
+      'Property Lead Generation Campaigns',
+      'Google & Meta Performance Ads',
+      'Local SEO & Google Maps Visibility',
+      'Project Branding & Brochure Design',
+      'Virtual Tour & Property Showcases',
+      'WhatsApp Site-Visit Funnels',
+      'Social Media & Video Marketing',
+    ],
+    ctaLabel: 'Accelerate Property Sales',
+    badgeClass: 'bg-indigo-50 text-indigo-700 border-indigo-200',
+  },
 ];
 
 export const SERVICES_LIST: ServiceItem[] = [
@@ -334,6 +359,7 @@ export const ASSESSMENT_OPTIONS = {
     'Doctor / Clinic',
     'PG / Hostel',
     'Retail Shop',
+    'Real Estate / Property Developer',
     'Other',
   ],
   challenges: [
@@ -364,12 +390,12 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     question: 'Which types of businesses do you work with?',
     answer:
-      'We specialize in four core segments: Politicians & Public Representatives, Doctors, Clinics & Healthcare Businesses, PG Owners & Hostel Businesses, and Retail Shops & Local Businesses. If you run another growth-focused business, we also build tailored strategies based on your goals.',
+      'We specialize in five core segments: Politicians & Public Representatives, Doctors, Clinics & Healthcare Businesses, PG Owners & Hostel Businesses, Retail Shops & Local Businesses, and Real Estate & Property Developers. If you run another growth-focused business, we also build tailored strategies based on your goals.',
   },
   {
     question: 'Do you provide website development?',
     answer:
-      'Yes. We design and develop modern, fast, mobile-responsive websites built specifically for credibility and conversion—including clinic websites with appointment flows, PG property showcases with WhatsApp booking integration, retail online catalogues, and official public representative websites.',
+      'Yes. We design and develop modern, fast, mobile-responsive websites built specifically for credibility and conversion—including clinic websites with appointment flows, PG property showcases with WhatsApp booking integration, real estate project showcase websites, retail online catalogues, and official public representative websites.',
   },
   {
     question: 'Can you help generate more leads and enquiries?',
@@ -389,7 +415,7 @@ export const FAQ_ITEMS: FAQItem[] = [
   {
     question: 'Do you work with businesses that are just starting?',
     answer:
-      'Yes. Whether you are launching a new clinic, opening a new PG property, establishing your public identity, or taking an existing local store digital for the first time, we help you build a strong foundation from day one.',
+      'Yes. Whether you are launching a new clinic, opening a new PG property, launching a new real estate project, establishing your public identity, or taking an existing local store digital for the first time, we help you build a strong foundation from day one.',
   },
   {
     question: 'How can I get started with Growsca?',

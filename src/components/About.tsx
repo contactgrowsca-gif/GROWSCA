@@ -57,7 +57,7 @@ export const About: React.FC = () => {
               </p>
               <p>
                 Whether you are building your public identity, growing a healthcare practice,
-                managing a PG or running a local retail business, we bring together strategy,
+                managing a PG, marketing real estate projects or running a local retail business, we bring together strategy,
                 marketing, branding and technology to help you move forward.
               </p>
               <p className="text-slate-900 font-semibold">

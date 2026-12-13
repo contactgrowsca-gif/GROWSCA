@@ -341,7 +341,7 @@ export const GrowthAssessment: React.FC = () => {
                               setBusinessName(e.target.value);
                               setErrors((prev) => ({ ...prev, businessName: undefined }));
                             }}
-                            placeholder="Clinic, PG, Shop, or Public Office name"
+                            placeholder="Clinic, PG, Real Estate, Shop, or Public Office"
                             className="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder-slate-400 focus:border-brand-blue focus:outline-none focus:ring-2 focus:ring-brand-blue/20"
                           />
                           {errors.businessName && (
